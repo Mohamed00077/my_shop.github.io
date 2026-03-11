@@ -1,0 +1,61 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: roboto;
+}
+
+header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    box-shadow: 5px 5px 10px #FF8C00;
+}
+.img img{
+    height: 50px;
+}
+
+.recherche{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    width: 70rem;
+    align-items: center;
+}
+.recherche input{
+    width: 55rem;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    border-bottom: 3px;
+}
+.filtre select{
+  width: 10rem;
+  height: 2rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+/* #Produit, #user{
+    /* background-color: black; */
+    /* width: 13rem;
+} */ 
+
+.imgProduit{
+    height: 3.5rem;
+    width: 6rem;
+}
+
+
+.btn_seDeconnecte{
+  width: 10rem;
+  height: 2rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.3s background-color 0.3s;
+}
+.btn_seDeconnecte:hover{
+    transform: scale(1.1);
+    background-color: gray;
+}

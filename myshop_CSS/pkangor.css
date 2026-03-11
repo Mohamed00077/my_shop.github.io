@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+     font-family: "Roboto", sans-serif;
+     font-optical-sizing: auto;
+} 
+
+
+/*---------------FORMULAIRE----------------*/
+
+.row{
+    background: white;
+    border-radius: 30px;
+    box-shadow: 2px 2px 2px #FF8C00;
+   
+}
+
+.login img{
+    border-top-left-radius: 30px;
+    border-bottom-left-radius: 30px;
+    margin-top: 50px;
+    width: 120%;
+}
+
+.login h1{
+    margin-left: 20px;
+    font-size: 4rem;
+    font-weight: 700;
+}
+
+.inp {
+    height: 40px;
+    width: 70%;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    box-shadow: -1px 1px 30px -11px rgba(0, 0, 0, 0.75);
+    -webkit-box-shadow: -1px 1px 30px -11px rgba(0,0,0,0.75);
+    -moz-box-shadow:-1px 1px 30px -11px rgba(0,0,0,0.75);
+}
+
+.btn1{
+    height: 50px;
+    width: 30%;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    background: #FF8C00;
+    color: white;
+}
+
+.btn1:hover{
+   background: #FF8C00;
+   transition: 0.5s;
+}
+
+.login a {
+    text-decoration: none;
+    color: #FF8C00;
+}
+
+.fa-google{
+  font-size: 3rem;
+  color: #FF8C00;
+}
+
+.fa-facebook{
+    font-size: 3rem;
+    color: blue;
+}
+
+.ins {
+    margin-top: 1rem;
+}
+
+.error {
+    color: red;
+}
+
+.success {
+    color: green;
+}
+
+.alert{
+   width: 60%;
+   margin-left: 144px;
+}
+
+/*-----------------index.php------------------*/
